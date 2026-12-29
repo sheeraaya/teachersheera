@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Teacher Sheera"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#e0115f"><meta name="robots" content="noindex">
-<style>@font-face{font-family:Lexend;font-weight:400;font-display:swap;src:url(lexend-400.woff2) format('woff2')}@font-face{font-family:Lexend;font-weight:500;font-display:swap;src:url(lexend-500.woff2) format('woff2')}@font-face{font-family:Lexend;font-weight:700;font-display:swap;src:url(lexend-700.woff2) format('woff2')}</style><script>window.TSC_LOCAL=1;window.TSC_VER="1.5 (29 Dec 2026)"</script>
+<style>@font-face{font-family:Lexend;font-weight:400;font-display:swap;src:url(lexend-400.woff2) format('woff2')}@font-face{font-family:Lexend;font-weight:500;font-display:swap;src:url(lexend-500.woff2) format('woff2')}@font-face{font-family:Lexend;font-weight:700;font-display:swap;src:url(lexend-700.woff2) format('woff2')}</style><script>window.TSC_LOCAL=1;window.TSC_VER="1.6 (29 Dec 2026)"</script>
 <style>
 :root{color-scheme:light;--home:#e0115f;--desk:#33104a;--deep:#33104a;--ink:#2a0d3d;--paper:#fff;--soft:#fbe4ee;--yel:#ffd21f;--red:#c8102e;--cls:#ffd21f}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -44,12 +44,16 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 14px;font-weight:7
 #shelf .big{background:var(--ink);color:#fff}#shelf .big.two{background:#fff;color:var(--ink);box-shadow:none}
 #acts{margin:12px 0 8px}#books select{font:inherit;font-size:16px;min-height:44px;max-width:150px;border:1.5px solid #a98bb8;border-radius:8px;background:#fff;color:var(--ink);padding:0 8px}
 #books .go{background:var(--ink);color:#fff;font-weight:700;padding:0 20px}#books .rt{background:#fff;padding:0 14px}
+#tabs #cadd{background:none;color:#fff;border:2px dashed #fff;display:flex;align-items:center;gap:8px;font-weight:500}#cadd svg{margin:0}#tabs.multi [aria-selected=true]{border-radius:14px;box-shadow:0 0 0 4px #fff}#tabs.multi~#shelf{border-radius:16px;margin-top:16px}#tabs button{overflow-wrap:anywhere}
+.dlg{position:fixed;inset:0;z-index:20;background:#2a0d3dcc;display:grid;place-items:center;padding:16px}.dlg>div{width:min(520px,100%);max-height:100%;overflow-y:auto;background:#fff;color:var(--ink);border-radius:16px;padding:20px}.dlg h2{margin:0 0 12px;font-size:22px}.dlg input{width:100%;height:46px;font-size:16px;border:1.5px solid #a98bb8;border-radius:8px;padding:0 10px;background:#fff;margin:2px 0 14px}.dlg .l{display:flex;flex-wrap:wrap;gap:8px}.dlg button{background:var(--soft);padding:0 16px;font-weight:500}.dlg .y{background:var(--yel)}.dlg p{margin:0 0 10px;font-size:15px;color:var(--red)}.dlg p:empty{display:none}
+#cc{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}#cc button{width:46px;height:46px;padding:0;border-radius:50%;background:var(--k)}#cc button[aria-pressed=true]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}#cD{color:var(--red)}
 #wd{position:fixed;inset:0;z-index:20;background:#2a0d3dcc;display:grid;place-items:center;padding:16px}#wd>div{width:min(560px,100%);max-height:100%;overflow-y:auto;background:#fff;color:var(--ink);border-radius:16px;padding:20px}#wd h2{margin:0 0 6px;font-size:22px}#wd p{margin:0 0 10px;font-size:15px}#wd .pv{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px}#wd .pv canvas{flex:none;height:250px;width:auto;border:1px solid #a98bb8}#wd input{width:100%;height:46px;font-size:16px;border:1.5px solid #a98bb8;border-radius:8px;padding:0 10px;background:#fff;margin:2px 0 12px}#wd .l{display:flex;flex-wrap:wrap;gap:8px}#wd button{background:var(--soft);padding:0 16px;font-weight:500}#wd .y{background:var(--yel)}#wd progress{width:100%;height:14px;accent-color:var(--home)}
 #whost{position:absolute;left:0;top:0;z-index:-1;background:#fff;color:#000;width:max-content;font:16px/1.2 'Times New Roman',serif;text-align:left}#whost *{min-width:auto;hyphens:manual!important;-webkit-hyphens:manual!important}#whost sub,#whost sup{font-size:66%;line-height:0}#whost p.wnum::before{display:inline-block;min-width:var(--h);text-indent:0;white-space:pre}#whost section>*{z-index:auto!important}
 #bk{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#bk button,#bk label{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;color:#fff;box-shadow:inset 0 0 0 1.5px #fff;font-size:15px;cursor:pointer}#bk input{position:absolute;opacity:0;width:1px;height:1px}
 #none{margin:4px 0}
 @media(max-width:620px){#tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#tabs [aria-selected=true]{border-radius:14px;box-shadow:0 0 0 4px #fff}#shelf{border-radius:16px;margin-top:16px}#books li{flex-wrap:wrap}#books .o{flex:1 0 100%}#books li{padding-bottom:10px}.hero{grid-template-columns:minmax(0,1fr)}.hero>svg{order:-1;max-height:220px}}
 </style>
+<div id="cd" class="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="ct"><div><h2 id="ct"></h2><label for="cn">Class name</label><input id="cn" maxlength="40" autocomplete="off" placeholder="Fizik Tingkatan 4"><span id="cl">Colour</span><div id="cc" role="group" aria-labelledby="cl"></div><p id="cm" role="status"></p><div class="l"><button class="y" id="cs">Save</button><button id="cx">Cancel</button><button id="cL">Move left</button><button id="cR">Move right</button><button id="cD">Delete class</button></div></div></div>
 <div id="wd" hidden role="dialog" aria-modal="true" aria-labelledby="wt"><div><h2 id="wt"></h2><p id="wm" role="status"></p><progress id="wp" max="1" value="0"></progress><div class="pv" id="wv" hidden></div><div id="wf" hidden><label for="wn">File name</label><input id="wn" maxlength="80" autocomplete="off"><div class="l"><button class="y" id="wadd">Add to this class</button><button id="wsave">Save file</button><button id="wx">Close</button></div></div><button id="wc">Cancel</button></div></div>
 <main id="lib"><div>
  <section class="hero"><div>
@@ -67,7 +71,7 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 14px;font-weight:7
   <g transform="translate(396 186) rotate(-52)"><path d="M0 0L26-11V11Z" fill="#f2d3a4"/><path d="M0 0L9-4V4Z" fill="#2a0d3d"/><path d="M26-11H128V11H26Z" fill="#ffc53d"/><path d="M26 3H128V11H26Z" fill="#dc9d12"/><path d="M128-11H146V11H128Z" fill="#d92d20"/></g>
  </svg></section>
  <div id="tabs" role="tablist" aria-label="Classes"></div>
- <section id="shelf" role="tabpanel"><div id="acts"><label class="big">Add PDFs<input type="file" id="file" multiple accept="application/pdf,.pdf"></label><button class="big two" id="resume" hidden>Back to open PDFs</button><button class="big two" id="blank">Whiteboard</button><button class="big two" id="graph">Graph paper</button><label class="big two" for="win">Word to PDF<input type="file" id="win" accept=".docx,.doc,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></label></div><p id="none" hidden></p><ul id="books"></ul></section>
+ <section id="shelf" role="tabpanel"><div id="acts"><label class="big">Add PDFs<input type="file" id="file" multiple accept="application/pdf,.pdf"></label><button class="big two" id="resume" hidden>Back to open PDFs</button><button class="big two" id="blank">Whiteboard</button><button class="big two" id="graph">Graph paper</button><button class="big two" id="cedit">Edit class</button><label class="big two" for="win">Word to PDF<input type="file" id="win" accept=".docx,.doc,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></label></div><p id="none" hidden></p><ul id="books"></ul></section>
  <p class="note" id="note">Your PDFs and notes are kept on this iPad only. Back up your notes often.</p>
  <div id="bk"><button id="bkup">Back up notes</button><label for="bkin">Restore notes<input type="file" id="bkin" accept="application/json,.json"></label><button id="upd" hidden>Check for updates</button></div><p class="note" id="ver" hidden></p>
 </div></main>
@@ -266,16 +270,24 @@ async function sync(bk=book){const id=bk.id;if(!cloud||!id)return;
 const adopt=(b=book)=>{b.meta={marks:[],off:0,...(b.ink.get('meta')?.v||{})}};
 
 /* ---------- rak buku ---------- */
-const TABS=[['k4','Kimia','Tingkatan 4'],['k5','Kimia','Tingkatan 5'],['s3','Sains','Tingkatan 3'],['s5','Sains','Tingkatan 5']],tabName=k=>{const t=TABS.find(t=>t[0]===k);return t?t[1]+' '+t[2]:'Belum disusun'};
-hadTab=TABS.some(t=>t[0]===pref.tab);if(!hadTab)pref.tab='k4';
-const HUE={k4:'#ffd21f',k5:'#2fd6c7',s3:'#ff9f45',s5:'#74c9ff','':'#ffffff'},hue=k=>document.documentElement.style.setProperty('--cls',HUE[k]||'#ffffff');
+/* the teacher's own list of classes: key, name, colour */
+const CDEF=[['k4','Kimia Tingkatan 4','#ffd21f'],['k5','Kimia Tingkatan 5','#2fd6c7'],['s3','Sains Tingkatan 3','#ff9f45'],['s5','Sains Tingkatan 5','#74c9ff']],CPAL=[['#ffd21f','Yellow'],['#2fd6c7','Turquoise'],['#ff9f45','Orange'],['#74c9ff','Sky blue'],['#ff9ecb','Pink'],['#9be36a','Green'],['#c9adff','Lavender'],['#ff9184','Coral'],['#dcf04d','Lime'],['#e9dccb','Sand']];
+let TABS=CDEF,HUE={},clsT=0,clsOk=false;
+const okCls=l=>Array.isArray(l)?l.filter(c=>Array.isArray(c)&&/^[a-z0-9]{1,24}$/.test(c[0])&&typeof c[1]==='string'&&c[1].trim()).map(c=>[c[0],c[1].trim().slice(0,40),/^#[0-9a-f]{6}$/i.test(c[2])?c[2]:'#ffd21f']):[];
+const useCls=l=>{l=okCls(l);if(!l.length)return;TABS=l;HUE=Object.fromEntries(l.map(c=>[c[0],c[2]]));HUE['']='#ffffff'};useCls(CDEF);
+try{const o=JSON.parse(localStorage.getItem('rm-cls')||'null');if(o){useCls(o.v);clsT=o.t||0}}catch{}
+async function saveCls(l){useCls(l);clsT=Date.now();try{localStorage.setItem('rm-cls',JSON.stringify({v:TABS,t:clsT}))}catch{}if(cloud)await slow(cloud.doc('ink/_classes').set({book:'_classes',page:'s',t:clsT,s:JSON.stringify(TABS)}),12000)}
+async function loadCls(){if(!cloud){clsOk=true;return}try{const d=await cloud.doc('ink/_classes').get();if(d.exists){const x=d.data();if(x.t>clsT){useCls(JSON.parse(x.s));clsT=x.t;try{localStorage.setItem('rm-cls',JSON.stringify({v:TABS,t:clsT}))}catch{}}}clsOk=true}catch{}}
+const isCls=k=>TABS.some(t=>t[0]===k),tabName=k=>TABS.find(t=>t[0]===k)?.[1]||'Belum disusun',esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+hadTab=isCls(pref.tab);if(!hadTab)pref.tab=TABS[0][0];
+const hue=k=>document.documentElement.style.setProperty('--cls',HUE[k]||'#ffffff');
 const boardId=()=>pref.tab==='k4'?'papan':'papan-'+pref.tab;
 async function allBooks(){let l=[];try{l=await tx('books','readonly',s=>s.getAll())}catch{}
  const all=new Map(l.map(b=>[b.id,b]));for(const[id,c]of cb){const b=all.get(id);all.set(id,b&&b.ts>c.ts?{...c,...b,parts:c.parts}:{...b,...c})}for(const[id,b]of adding)if(!all.has(id))all.set(id,b);return[...all.values()].sort((a,b)=>b.ts-a.ts)}
 async function shelf(){let l=await allBooks(),kept=new Set();if(LOCAL)try{kept=new Set(await tx('blobs','readonly',s=>s.getAllKeys()))}catch{}{const n=ws===pref.tab&&docs.length?docs.length:sess[pref.tab]?.tabs?.length||0;$('resume').hidden=!n;$('resume').textContent=`Carry on with last PDFs (${n})`}
  if(!hadTab&&l.length){hadTab=true;const b=l.reduce((a,b)=>b.ts>a.ts?b:a);if(TABS.some(t=>t[0]===b.tab))pref.tab=b.tab}
- l.sort((a,b)=>b.ts-a.ts);const of=b=>TABS.some(t=>t[0]===b.tab)?b.tab:'',loose=l.filter(b=>!of(b)).length;if(pref.tab===''&&!loose)pref.tab='k4';
- $('tabs').innerHTML=[...TABS,...(loose?[['','Belum disusun','Pilih kelas']]:[])].map(([k,a,b])=>`<button role="tab" data-k="${k}" style="--k:${HUE[k]}" aria-selected="${k===pref.tab}">${a} ${b}<small>${l.filter(x=>of(x)===k).length} buku</small></button>`).join('');
+ l.sort((a,b)=>b.ts-a.ts);const of=b=>TABS.some(t=>t[0]===b.tab)?b.tab:'',loose=isReady?l.filter(b=>!of(b)).length:0;if(pref.tab===''?!loose&&isReady:!isCls(pref.tab)&&isReady)pref.tab=TABS[0][0];
+ $('tabs').innerHTML=[...TABS,...(loose?[['','Belum disusun']]:[])].map(([k,a])=>`<button role="tab" data-k="${k}" style="--k:${HUE[k]}" aria-selected="${k===pref.tab}">${esc(a)}<small>${l.filter(x=>of(x)===k).length} buku</small></button>`).join('')+'<button id="cadd"><svg class="i" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add class</button>';{const t=$('tabs');t.classList.toggle('multi',t.firstChild.offsetTop!==t.lastChild.offsetTop)}$('cedit').hidden=pref.tab==='';
  hue(pref.tab);$('acts').hidden=pref.tab==='';l=l.filter(b=>of(b)===pref.tab);$('none').hidden=!!l.length;$('none').textContent='No books for '+tabName(pref.tab)+' yet. Tap Add PDFs to add one or more.';if(!l.length&&!cloudReady)$('none').textContent='Loading your books…';
  const ul=$('books');ul.replaceChildren();
  for(const b of l){const li=document.createElement('li'),o=document.createElement('button'),d=document.createElement('button'),t=document.createElement('b'),s=document.createElement('small');
@@ -285,12 +297,29 @@ async function shelf(){let l=await allBooks(),kept=new Set();if(LOCAL)try{kept=n
   const m=document.createElement('select');m.setAttribute('aria-label','Move '+b.name+' to another class');m.id='mv-'+b.id;m.add(new Option('Move to…',''));for(const[k]of TABS)if(k!==b.tab)m.add(new Option(tabName(k),k));
   m.onchange=async()=>{if(!m.value)return;try{await tx('books','readwrite',s=>s.put({...b,tab:m.value}))}catch{}patch(b.id,{tab:m.value,ts:Date.now()});const od=docs.find(d=>d.book.id===b.id);if(od)od.book.tab=m.value;shelf()};
   li.append(o,op,rt,m,d);ul.append(li)}}
-$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;pref.tab=b.dataset.k;savePref();shelf();enterClass(pref.tab)};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='cadd')return editCls(null);pref.tab=b.dataset.k;savePref();shelf();enterClass(pref.tab)};
 let opening=0;
 async function reopen(b,at){const me=++opening;try{let f=held.get(b.id);if(!f)try{f=await tx('blobs','readonly',s=>s.get(b.id))}catch{}
   if(!await good(f))f=null;
   if(!f&&has(b))f=await fetchPdf(b);if(me!==opening)return;if(!f)throw 0;await open(b.id,b.name,f,at||b.last,b.tab)}
  catch(e){if(me!==opening&&e?.message==='get')return;showLib();libMsg(e?.message==='get'?'This PDF could not be downloaded. Check your internet connection and tap Open again.':'This PDF was not saved on this device. Tap Add PDFs and choose the same file once more. Your notes will come back with it.')}}
+
+/* ---------- add, rename, recolour, reorder and delete classes ---------- */
+let ck=null,ccol='',cbusy=false;
+const csw=()=>{$('cc').innerHTML=CPAL.map(([v,n])=>`<button data-c="${v}" style="--k:${v}" aria-label="${n}" aria-pressed="${v===ccol}"></button>`).join('')};
+async function editCls(k){if(!isReady){libMsg('Loading your classes…');await readyP;$('note').textContent='';await shelf()}if(!clsOk)return libMsg('Your classes could not be loaded. Check your internet connection, then open this page again.');
+ ck=k;const c=TABS.find(t=>t[0]===k),used=TABS.map(t=>t[2]);ccol=c?c[2]:(CPAL.find(q=>!used.includes(q[0]))||CPAL[TABS.length%CPAL.length])[0];$('ct').textContent=c?'Edit class':'Add a class';$('cn').value=c?c[1]:'';$('cm').textContent='';$('cs').textContent=c?'Save':'Add class';$('cD').textContent='Delete class';for(const b of['cL','cR','cD'])$(b).hidden=!c;cmv();csw();$('cd').hidden=false;if(!c)$('cn').focus()}
+const cmv=()=>{const i=TABS.findIndex(t=>t[0]===ck);$('cL').disabled=i<=0;$('cR').disabled=i===TABS.length-1;$('cD').disabled=TABS.length<2},cclose=()=>{$('cd').hidden=true};
+const cput=async(l,then)=>{if(cbusy)return;cbusy=true;const old=TABS;try{await saveCls(l);then?.();await shelf()}catch{useCls(old);clsT=0;try{localStorage.setItem('rm-cls',JSON.stringify({v:old,t:0}))}catch{}await shelf();$('cm').textContent='Not saved. Check your internet connection and try again.'}finally{cbusy=false}};
+$('cedit').onclick=()=>editCls(pref.tab);$('cx').onclick=cclose;
+$('cc').onclick=e=>{const b=e.target.closest('button');if(b){ccol=b.dataset.c;csw()}};
+$('cn').oninput=()=>$('cm').textContent='';
+$('cn').onkeydown=e=>{if(e.key==='Enter')$('cs').click()};
+$('cs').onclick=()=>{const n=$('cn').value.replace(/\s+/g,' ').trim();if(!n)return $('cm').textContent='Type a name for the class.';if(TABS.some(t=>t[0]!==ck&&t[1].toLowerCase()===n.toLowerCase()))return $('cm').textContent='You already have a class with this name.';
+ const nk=ck||'c'+Date.now().toString(36);cput(ck?TABS.map(t=>t[0]===ck?[ck,n,ccol]:t):[...TABS,[nk,n,ccol]],()=>{cclose();if(!ck){pref.tab=nk;hadTab=true;savePref();libMsg(n+' is ready. Tap Add PDFs to put in the first book.')}})};
+const cshift=d=>{const l=[...TABS],i=l.findIndex(t=>t[0]===ck),q=i+d;if(q<0||q>=l.length)return;[l[i],l[q]]=[l[q],l[i]];cput(l,cmv)};$('cL').onclick=()=>cshift(-1);$('cR').onclick=()=>cshift(1);
+$('cD').onclick=async()=>{const n=(await allBooks()).filter(b=>b.tab===ck).length;if($('cD').textContent==='Delete class'){$('cD').textContent='Confirm delete';$('cm').textContent=n?`${n} PDF${n>1?'s':''} in this class will move to Belum disusun. Your notes stay.`:'This class has no PDFs.';return}
+ const k=ck;cput(TABS.filter(t=>t[0]!==k),()=>{if(ws===k){leaveWs();ws=null}pref.tab=TABS[0][0];savePref();cclose()})};
 
 /* ---------- PDFs kept in the account ---------- */
 const cb=new Map(),adding=new Map(),held=new Map(),state={},bchain={};let store=null,cloudReady=false,queue=Promise.resolve();
@@ -338,7 +367,7 @@ const tabOf=D=>D.stub?{id:D.book.id,name:D.book.name,tab:D.book.tab,m:D.stub.m,a
 function writeSess(){clearTimeout(sessTimer);sessTimer=0;const v=JSON.stringify(sess);try{localStorage.setItem('rm-sess',JSON.stringify({v:sess,t:sessT}))}catch{}if(cloud)cloud.doc('ink/_session').set({book:'_session',page:'s',t:sessT,s:v}).catch(()=>{})}
 function saveSess(now){if(ws===null||restoring)return;const o=sess[ws],n=docs.length?{tabs:docs.map(tabOf),on:active.d?.book.id||o?.on,side:split?other().d?.book.id||null:null}:lastShut?{tabs:[lastShut],on:lastShut.id,side:null}:o;
  if(n&&JSON.stringify(n)!==JSON.stringify(o)){sess[ws]=n;sessT=Date.now();clearTimeout(sessTimer);sessTimer=setTimeout(writeSess,900)}if(now&&sessTimer)writeSess()}
-async function loadSess(){if(cloud)try{const d=await cloud.doc('ink/_session').get();if(d.exists){const x=d.data();if(x.t>sessT){const mine=ws!==null?sess[ws]:null;sess=JSON.parse(x.s);sessT=x.t;if(mine&&docs.length)sess[ws]=mine}}}catch{}
+async function loadSess(){await loadCls();if(cloud)try{const d=await cloud.doc('ink/_session').get();if(d.exists){const x=d.data();if(x.t>sessT){const mine=ws!==null?sess[ws]:null;sess=JSON.parse(x.s);sessT=x.t;if(mine&&docs.length)sess[ws]=mine}}}catch{}
  sessReady=true;checkReady();if(!$('lib').hidden)shelf()}
 function leaveWs(){if(ws===null)return;saveSess(true);flush();restoring=true;opening++;quiet();if(split)setSplit(false);if(active.d){halt();active.d=null;loadCtx(active)}for(const D of docs)D.book.pdf?.destroy();docs.length=0;restoring=false;lastShut=null}
 async function enterWs(k){if(ws===k&&docs.length)return;if(!isReady)await readyP;if(ws===k&&docs.length)return;const same=ws===k;if(!same){leaveWs();ws=k}const S=sess[k];if(!S?.tabs?.length)return;const have=new Map((await allBooks()).map(b=>[b.id,b]));if(ws!==k||docs.length)return;
@@ -375,9 +404,9 @@ function docsUI(){if(tdrag?.on)return;const w=$('docs'),x=w.scrollLeft;w.replace
  const a=document.createElement('button');a.className='ad';a.id='addtab';a.innerHTML='<svg class="i"><path d="M12 5v14M5 12h14"/></svg>Open another';a.onclick=()=>$('pick').hidden?picker(''):$('pick').hidden=true;w.append(a);w.scrollLeft=x;saveSess()}
 async function picker(to){const l=await allBooks(),k=$('pick');quiet();k.replaceChildren();const h=document.createElement('div'),x=document.createElement('button');h.className='h';h.textContent=to?'Open side by side with':'Open in a new tab';x.setAttribute('aria-label','Close');x.innerHTML='<svg class="i"><path d="M6 6l12 12M18 6L6 18"/></svg>';x.onclick=()=>k.hidden=true;h.append(x);k.append(h);
  const add=(name,note,tab,f)=>{const b=document.createElement('button'),i=document.createElement('i'),s=document.createElement('span'),m=document.createElement('small');b.className='b';b.style.setProperty('--k',HUE[tab]||'#ccc');s.textContent=name;m.textContent=note;b.append(i,s,m);b.onclick=()=>{k.hidden=true;dest=to;f()};k.append(b)};
- const at=b=>{const i=TABS.findIndex(t=>t[0]===b.tab);return i<0?9:i},shown=id=>PANES.some(p=>p.d?.book.id===id);
+ const at=b=>{const i=TABS.findIndex(t=>t[0]===b.tab);return i<0?999:i},shown=id=>PANES.some(p=>p.d?.book.id===id);
  for(const b of l.sort((a,b)=>at(a)-at(b)))if(!shown(b.id))add(b.name,tabName(b.tab),b.tab,()=>reopen(b));
- const T=TABS.some(t=>t[0]===book.tab)?book.tab:'k4',bid=T==='k4'?'papan':'papan-'+T;if(!shown(bid)){add('Whiteboard',tabName(T),T,()=>open(bid,'Whiteboard '+tabName(T),null,1,T));add('Graph paper',tabName(T),T,async()=>{await open(bid,'Whiteboard '+tabName(T),null,1,T,'g');if(mode2==='g'&&!strokes.some(k=>k.t==='g'))panel(true)})}
+ const T=isCls(book.tab)?book.tab:isCls(ws)?ws:TABS[0][0],bid=T==='k4'?'papan':'papan-'+T;if(!shown(bid)){add('Whiteboard',tabName(T),T,()=>open(bid,'Whiteboard '+tabName(T),null,1,T));add('Graph paper',tabName(T),T,async()=>{await open(bid,'Whiteboard '+tabName(T),null,1,T,'g');if(mode2==='g'&&!strokes.some(k=>k.t==='g'))panel(true)})}
  add('Add new PDFs…','','',()=>showLib());k.hidden=false}
 $('spl').onclick=()=>{if(split)return setSplit(false);const o=docs.filter(d=>d!==active.d);if(o.length===1){if(o[0].stub){dest='split';wake(o[0])}else{setSplit(true);activate(other());show(o[0])}}else picker('split')};
 {let g=null;const G=$('gut');G.addEventListener('pointerdown',e=>{e.preventDefault();g=e.pointerId;G.setPointerCapture(g)});G.addEventListener('pointermove',e=>{if(g!==e.pointerId)return;const b=$('desk').getBoundingClientRect(),v=getComputedStyle($('desk')).flexDirection==='column',f=Math.max(.25,Math.min(.75,v?(e.clientY-b.top)/b.height:(e.clientX-b.left)/b.width));for(const p of PANES)p.stage.style.flexGrow=p.stage.style.order==='0'?f:1-f});for(const t of['pointerup','pointercancel'])G.addEventListener(t,()=>g=null)}
@@ -850,13 +879,14 @@ async function gather(){flush();const m=new Map();try{for(const x of await tx('i
  if(cloud)for(const d of(await cloud.collection('ink').get()).docs){const x=d.data(),k=x.book+'/'+x.page;if(x.book[0]==='_')continue;if(!m.has(k)||m.get(k).t<x.t)m.set(k,{book:x.book,page:x.page,t:x.t,v:JSON.parse(x.s)})}return m}
 $('bkup').onclick=async()=>{libMsg('Preparing the backup…');try{const m=await gather(),b=(await allBooks()).map(({id,name,tab,n,last,ts})=>({id,name,tab,n,last,ts})),d=new Date(),day=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   const im={};for(const x of m.values())if(Array.isArray(x.v))for(const k of x.v)if(k.t==='i'&&!im[k.id])try{const f=await picBlob(k);if(f)im[k.id]=await new Promise((ok,no)=>{const q=new FileReader();q.onload=()=>ok(q.result);q.onerror=no;q.readAsDataURL(f)})}catch{}
-  const data=new Blob([JSON.stringify({app:'teacher-sheera',v:1,made:Date.now(),pics:im,books:b,ink:[...m.values()],sess})],{type:'application/json'});const n=[...m.values()].filter(x=>x.page!=='meta'&&x.v.length).length;
+  const data=new Blob([JSON.stringify({app:'teacher-sheera',v:1,made:Date.now(),pics:im,books:b,ink:[...m.values()],sess,classes:TABS})],{type:'application/json'});const n=[...m.values()].filter(x=>x.page!=='meta'&&x.v.length).length;
   const go=async()=>{try{await dl.save({filename:`Teacher Sheera notes ${day}.json`,data});libMsg(`Backup made: ${pg(n)} of notes. PDF files are not inside it, so keep those in the Files app.`)}catch{libMsg('The backup was not saved.')}};
   const B=$('bkup');libMsg(`${pg(n)} of notes ready. Tap Save backup now.`);B.textContent='Save backup now';const old=B.onclick;B.onclick=async()=>{B.textContent='Back up notes';B.onclick=old;await go()}}catch{libMsg('The backup could not be made. Check your internet connection and try again.')}};
 $('bkin').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let j;try{j=JSON.parse(await f.text());if(j.app!=='teacher-sheera'||!Array.isArray(j.ink))throw 0}catch{return libMsg('This is not a Teacher Sheera notes backup.')}
  libMsg('Restoring notes…');leaveWs();ws=null;let n=0;try{const have=await gather(),amap={};for(const[id,u]of Object.entries(j.pics||{})){const q=/^data:(image\/(?:png|jpeg));base64,([A-Za-z0-9+/=]+)$/.exec(u);if(!q||!/^img_\w+$/.test(id))continue;const f=new Blob([Uint8Array.from(atob(q[2]),c=>c.charCodeAt(0))],{type:q[1]});await tx('blobs','readwrite',s=>s.put(f,id)).catch(()=>{});pic.delete(id);if(store){const a=await upPic(id,f);if(a)amap[id]=a}}
   for(const x of j.ink){if(Array.isArray(x.v))x.v=x.v.map(k=>{if(k?.t!=='i')return k;const{a,...o}=k;return amap[k.id]?{...o,a:amap[k.id]}:LOCAL||!a?o:k});if(typeof x.book!=='string'||typeof x.page!=='string'||!/^(p|b|g)\d+$|^meta$/.test(x.page)||(x.page!=='meta'&&!Array.isArray(x.v)))continue;const k=x.book+'/'+x.page,o=have.get(k);if(o&&o.t>=x.t)continue;await tx('ink','readwrite',s=>s.put({key:k,v:x.v,t:x.t}));if(cloud)await push(x.book,x.page,{v:x.v,t:x.t});if(x.page!=='meta')n++}
   const now=new Set((await allBooks()).map(b=>b.id));for(const b of j.books||[])if(b?.id&&!now.has(b.id))await tx('books','readwrite',s=>s.put({id:String(b.id),name:String(b.name),tab:String(b.tab),n:b.n|0,last:b.last||1,ts:b.ts||0}));
+  {const add=okCls(j.classes).filter(c=>!isCls(c[0]));if(add.length)await saveCls([...TABS,...add]).catch(()=>{})}
   for(const k in j.sess||{})if(!sess[k])sess[k]=j.sess[k];sessT=Date.now();writeSess();await shelf();libMsg(n?`${pg(n)} of notes restored. Add the same PDF files and the notes will appear on them.`:'Your notes here are already up to date.')}catch{libMsg('Some notes could not be restored. Try again.')}};
 if(LOCAL){$('note').textContent='Your PDFs and notes are kept on this iPad only. Back up your notes often.';$('prep').previousElementSibling.previousElementSibling.hidden=$('prep').previousElementSibling.hidden=$('prep').hidden=true;navigator.storage?.persist?.().catch(()=>{});
  $('ver').hidden=$('upd').hidden=false;$('ver').textContent='Version '+(window.TSC_VER||'');
